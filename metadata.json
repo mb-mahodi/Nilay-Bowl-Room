@@ -1,0 +1,6 @@
+{
+  "name": "Bowl Room",
+  "description": "An interactive walk through an indoor skate shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
